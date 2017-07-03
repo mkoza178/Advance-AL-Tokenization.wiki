@@ -1,1 +1,8 @@
-Welcome to the Advance-AL-Tokenization wiki!
+**Test Plan URL:** https://docs.google.com/spreadsheets/d/1pVlGHy5NoNDPU6OyUeMIdT2AcdY8IlCFAUFUGgGH-AA/edit#gid=1674324447
+
+**URLs**
+Admin:  https://test-advance.subconadmin.com
+Solicitor: https://test-advance-alabama.solicitor-concierge.com
+Subcon Site: http://test-member.al.com/
+CMS: https://test-advance.mg2cms.com
+Mobile LTE: https://test-advance-alabama.mg2mobile.com
